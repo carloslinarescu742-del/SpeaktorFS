@@ -40,6 +40,9 @@ console.log("CLICK", e.target);
 
  const audio = new Audio(SOUND_URL);
 
+// Volumen del audio de la URL (0.0 a 1.0)
+audio.volume = 0.3; // 30%
+
 audio.play().catch(err => {
     console.error(err);
     procesando = false;
